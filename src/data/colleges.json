@@ -1,0 +1,5517 @@
+[
+  {
+    "code": "JNTUV-002",
+    "name": "MVGR College of Engineering",
+    "district": "Visakhapatnam",
+    "year": "1997",
+    "type": "AUT",
+    "category": "Engineering",
+    "programme": "Both",
+    "website": "https://www.mvgrce.edu.in",
+    "naac": "A++",
+    "branches": [
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering",
+        "intake": 300
+      },
+      {
+        "level": "UG",
+        "course": "Electronics & Communication Engineering",
+        "intake": 180
+      },
+      {
+        "level": "UG",
+        "course": "Electrical and Electronics Engineering",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Mechanical Engineering",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Information Technology",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "CSE (Artificial Intelligence & Machine Learning)",
+        "intake": 120
+      },
+      {
+        "level": "PG",
+        "course": "Computer Science and Engineering",
+        "intake": 24
+      },
+      {
+        "level": "PG",
+        "course": "Power Systems and Power Electronics",
+        "intake": 18
+      }
+    ],
+    "fees": [
+      {
+        "sno": 1,
+        "description": "Application Processing Fee (UG/PG)",
+        "category": "ALL",
+        "feeAmount": 750,
+        "totalDemand": 750,
+        "totalCollection": 638,
+        "totalDue": 112,
+        "dateOfCredit": "12.04.2023"
+      },
+      {
+        "sno": 2,
+        "description": "Application Processing Fee (Both UG & PG)",
+        "category": "ALL",
+        "feeAmount": 1000,
+        "totalDemand": 1000,
+        "totalCollection": 850,
+        "totalDue": 150,
+        "dateOfCredit": "12.04.2023"
+      },
+      {
+        "sno": 3,
+        "description": "Inspection Fee for Temp. Affiliation UG (4 courses)",
+        "category": "NONAUT",
+        "feeAmount": 20000,
+        "totalDemand": 23000,
+        "totalCollection": 19550,
+        "totalDue": 3450,
+        "dateOfCredit": "20.04.2023"
+      },
+      {
+        "sno": 4,
+        "description": "Inspection Fee for Temp. Affiliation PG",
+        "category": "NONAUT",
+        "feeAmount": 10000,
+        "totalDemand": 80000,
+        "totalCollection": 68000,
+        "totalDue": 12000,
+        "dateOfCredit": "21.04.2023"
+      },
+      {
+        "sno": 5,
+        "description": "Inspection Fee for Permanent Affiliation UG",
+        "category": "AUT",
+        "feeAmount": 40000,
+        "totalDemand": 280000,
+        "totalCollection": 238000,
+        "totalDue": 42000,
+        "dateOfCredit": "25.04.2023"
+      },
+      {
+        "sno": 6,
+        "description": "M.Tech / M.Pharmacy per course",
+        "category": "AUT",
+        "feeAmount": 50000,
+        "totalDemand": 300000,
+        "totalCollection": 255000,
+        "totalDue": 45000,
+        "dateOfCredit": "01.05.2023"
+      },
+      {
+        "sno": 7,
+        "description": "Affiliation Fee \u2014 Year 1 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 10500,
+        "totalCollection": 8925,
+        "totalDue": 1575,
+        "dateOfCredit": "10.05.2023"
+      },
+      {
+        "sno": 8,
+        "description": "Affiliation Fee \u2014 Year 2 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": 17850,
+        "totalDue": 3150,
+        "dateOfCredit": "10.05.2023"
+      },
+      {
+        "sno": 9,
+        "description": "Affiliation Fee \u2014 Year 3 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": 17850,
+        "totalDue": 3150,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 10,
+        "description": "Affiliation Fee \u2014 Year 4 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 11,
+        "description": "Common Service Fee \u2014 IV Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1620600,
+        "totalCollection": 1377510,
+        "totalDue": 243090,
+        "dateOfCredit": "15.06.2023"
+      },
+      {
+        "sno": 12,
+        "description": "Common Service Fee \u2014 III Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1598400,
+        "totalCollection": 1358640,
+        "totalDue": 239760,
+        "dateOfCredit": "15.06.2023"
+      },
+      {
+        "sno": 13,
+        "description": "Common Service Fee \u2014 II Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1350500,
+        "totalCollection": 1147925,
+        "totalDue": 202575,
+        "dateOfCredit": null
+      }
+    ]
+  },
+  {
+    "code": "JNTUV-003",
+    "name": "GMR Institute of Technology",
+    "district": "Srikakulam",
+    "year": "1999",
+    "type": "AUT",
+    "category": "Engineering",
+    "programme": "Both",
+    "website": "https://www.gmrit.edu.in",
+    "naac": "A",
+    "branches": [
+      {
+        "level": "UG",
+        "course": "Civil Engineering",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science & Engineering (Artificial Intelligence And Machine Learning )",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science And Engineering",
+        "intake": 240
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science And Engineering (Cyber Security)",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Electronics & Communication Engg",
+        "intake": 180
+      },
+      {
+        "level": "UG",
+        "course": "Information Technology",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Mechanical Engineering",
+        "intake": 120
+      },
+      {
+        "level": "PG",
+        "course": "Power And Industrial Drives",
+        "intake": 12
+      },
+      {
+        "level": "PG",
+        "course": "Computer Science And Engineering",
+        "intake": 12
+      },
+      {
+        "level": "PG",
+        "course": "Transportati On Engineering",
+        "intake": 12
+      },
+      {
+        "level": "PG",
+        "course": "Vlsi And Embedded Systems Design",
+        "intake": 12
+      },
+      {
+        "level": "PG",
+        "course": "Thermal Engineering",
+        "intake": 12
+      }
+    ],
+    "fees": [
+      {
+        "sno": 1,
+        "description": "Application Processing Fee (UG/PG)",
+        "category": "ALL",
+        "feeAmount": 750,
+        "totalDemand": 750,
+        "totalCollection": 450,
+        "totalDue": 300,
+        "dateOfCredit": "12.04.2023"
+      },
+      {
+        "sno": 2,
+        "description": "Application Processing Fee (Both UG & PG)",
+        "category": "ALL",
+        "feeAmount": 1000,
+        "totalDemand": 1000,
+        "totalCollection": 600,
+        "totalDue": 400,
+        "dateOfCredit": "12.04.2023"
+      },
+      {
+        "sno": 3,
+        "description": "Inspection Fee for Temp. Affiliation UG (4 courses)",
+        "category": "NONAUT",
+        "feeAmount": 20000,
+        "totalDemand": 23000,
+        "totalCollection": 13800,
+        "totalDue": 9200,
+        "dateOfCredit": "20.04.2023"
+      },
+      {
+        "sno": 4,
+        "description": "Inspection Fee for Temp. Affiliation PG",
+        "category": "NONAUT",
+        "feeAmount": 10000,
+        "totalDemand": 80000,
+        "totalCollection": 48000,
+        "totalDue": 32000,
+        "dateOfCredit": "21.04.2023"
+      },
+      {
+        "sno": 5,
+        "description": "Inspection Fee for Permanent Affiliation UG",
+        "category": "AUT",
+        "feeAmount": 40000,
+        "totalDemand": 280000,
+        "totalCollection": 168000,
+        "totalDue": 112000,
+        "dateOfCredit": "25.04.2023"
+      },
+      {
+        "sno": 6,
+        "description": "M.Tech / M.Pharmacy per course",
+        "category": "AUT",
+        "feeAmount": 50000,
+        "totalDemand": 300000,
+        "totalCollection": 180000,
+        "totalDue": 120000,
+        "dateOfCredit": "01.05.2023"
+      },
+      {
+        "sno": 7,
+        "description": "Affiliation Fee \u2014 Year 1 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 10500,
+        "totalCollection": 6300,
+        "totalDue": 4200,
+        "dateOfCredit": "10.05.2023"
+      },
+      {
+        "sno": 8,
+        "description": "Affiliation Fee \u2014 Year 2 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": 12600,
+        "totalDue": 8400,
+        "dateOfCredit": "10.05.2023"
+      },
+      {
+        "sno": 9,
+        "description": "Affiliation Fee \u2014 Year 3 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": 12600,
+        "totalDue": 8400,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 10,
+        "description": "Affiliation Fee \u2014 Year 4 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 11,
+        "description": "Common Service Fee \u2014 IV Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1620600,
+        "totalCollection": 972360,
+        "totalDue": 648240,
+        "dateOfCredit": "15.06.2023"
+      },
+      {
+        "sno": 12,
+        "description": "Common Service Fee \u2014 III Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1598400,
+        "totalCollection": 959040,
+        "totalDue": 639360,
+        "dateOfCredit": "15.06.2023"
+      },
+      {
+        "sno": 13,
+        "description": "Common Service Fee \u2014 II Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1350500,
+        "totalCollection": 810300,
+        "totalDue": 540200,
+        "dateOfCredit": null
+      }
+    ]
+  },
+  {
+    "code": "JNTUV-004",
+    "name": "Lendi Institute of Engineering & Technology",
+    "district": "East Godavari",
+    "year": "2001",
+    "type": "AUT",
+    "category": "Engineering",
+    "programme": "Both",
+    "website": "https://www.lendi.edu.in",
+    "naac": "A",
+    "branches": [
+      {
+        "level": "UG",
+        "course": "Computer Science & Engineering",
+        "intake": 360
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science And Information Technology",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science And Systems Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Electrical And Electronics Engineering",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Electronics And Communications Engineering",
+        "intake": 240
+      },
+      {
+        "level": "UG",
+        "course": "Mechanical Engineering",
+        "intake": 120
+      },
+      {
+        "level": "PG",
+        "course": "Embedded System And Vlsi Design",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "Computer Science & Engineering",
+        "intake": 9
+      },
+      {
+        "level": "PG",
+        "course": "Power System And Control Automation",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "Machine Design",
+        "intake": 18
+      }
+    ],
+    "fees": [
+      {
+        "sno": 1,
+        "description": "Application Processing Fee (UG/PG)",
+        "category": "ALL",
+        "feeAmount": 750,
+        "totalDemand": 750,
+        "totalCollection": 300,
+        "totalDue": 450,
+        "dateOfCredit": "12.04.2023"
+      },
+      {
+        "sno": 2,
+        "description": "Application Processing Fee (Both UG & PG)",
+        "category": "ALL",
+        "feeAmount": 1000,
+        "totalDemand": 1000,
+        "totalCollection": 400,
+        "totalDue": 600,
+        "dateOfCredit": "12.04.2023"
+      },
+      {
+        "sno": 3,
+        "description": "Inspection Fee for Temp. Affiliation UG (4 courses)",
+        "category": "NONAUT",
+        "feeAmount": 20000,
+        "totalDemand": 23000,
+        "totalCollection": 9200,
+        "totalDue": 13800,
+        "dateOfCredit": "20.04.2023"
+      },
+      {
+        "sno": 4,
+        "description": "Inspection Fee for Temp. Affiliation PG",
+        "category": "NONAUT",
+        "feeAmount": 10000,
+        "totalDemand": 80000,
+        "totalCollection": 32000,
+        "totalDue": 48000,
+        "dateOfCredit": "21.04.2023"
+      },
+      {
+        "sno": 5,
+        "description": "Inspection Fee for Permanent Affiliation UG",
+        "category": "AUT",
+        "feeAmount": 40000,
+        "totalDemand": 280000,
+        "totalCollection": 112000,
+        "totalDue": 168000,
+        "dateOfCredit": "25.04.2023"
+      },
+      {
+        "sno": 6,
+        "description": "M.Tech / M.Pharmacy per course",
+        "category": "AUT",
+        "feeAmount": 50000,
+        "totalDemand": 300000,
+        "totalCollection": 120000,
+        "totalDue": 180000,
+        "dateOfCredit": "01.05.2023"
+      },
+      {
+        "sno": 7,
+        "description": "Affiliation Fee \u2014 Year 1 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 10500,
+        "totalCollection": 4200,
+        "totalDue": 6300,
+        "dateOfCredit": "10.05.2023"
+      },
+      {
+        "sno": 8,
+        "description": "Affiliation Fee \u2014 Year 2 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": 8400,
+        "totalDue": 12600,
+        "dateOfCredit": "10.05.2023"
+      },
+      {
+        "sno": 9,
+        "description": "Affiliation Fee \u2014 Year 3 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": 8400,
+        "totalDue": 12600,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 10,
+        "description": "Affiliation Fee \u2014 Year 4 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 11,
+        "description": "Common Service Fee \u2014 IV Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1620600,
+        "totalCollection": 648240,
+        "totalDue": 972360,
+        "dateOfCredit": "15.06.2023"
+      },
+      {
+        "sno": 12,
+        "description": "Common Service Fee \u2014 III Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1598400,
+        "totalCollection": 639360,
+        "totalDue": 959040,
+        "dateOfCredit": "15.06.2023"
+      },
+      {
+        "sno": 13,
+        "description": "Common Service Fee \u2014 II Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1350500,
+        "totalCollection": 540200,
+        "totalDue": 810300,
+        "dateOfCredit": null
+      }
+    ]
+  },
+  {
+    "code": "JNTUV-005",
+    "name": "Avanthi Institute of Engineering & Technology",
+    "district": "West Godavari",
+    "year": "2003",
+    "type": "AUT",
+    "category": "Engineering",
+    "programme": "Both",
+    "website": "https://www.avanthi.edu.in",
+    "naac": "B+",
+    "branches": [
+      {
+        "level": "Diploma",
+        "course": "Computer Engineering",
+        "intake": 120
+      },
+      {
+        "level": "Diploma",
+        "course": "Electronics & Communication Engg",
+        "intake": 420
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science And Engineering (Data Science)",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science And Engineering(Artificial Intelligence And Machine Learning)",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Electrical And Electronics Engineering",
+        "intake": 180
+      },
+      {
+        "level": "PG",
+        "course": "Computer Science And Engineering",
+        "intake": 24
+      }
+    ],
+    "fees": [
+      {
+        "sno": 1,
+        "description": "Application Processing Fee (UG/PG)",
+        "category": "ALL",
+        "feeAmount": 750,
+        "totalDemand": 750,
+        "totalCollection": 750,
+        "totalDue": 0,
+        "dateOfCredit": "12.04.2023"
+      },
+      {
+        "sno": 2,
+        "description": "Application Processing Fee (Both UG & PG)",
+        "category": "ALL",
+        "feeAmount": 1000,
+        "totalDemand": 1000,
+        "totalCollection": 1000,
+        "totalDue": 0,
+        "dateOfCredit": "12.04.2023"
+      },
+      {
+        "sno": 3,
+        "description": "Inspection Fee for Temp. Affiliation UG (4 courses)",
+        "category": "NONAUT",
+        "feeAmount": 20000,
+        "totalDemand": 23000,
+        "totalCollection": 23000,
+        "totalDue": 0,
+        "dateOfCredit": "20.04.2023"
+      },
+      {
+        "sno": 4,
+        "description": "Inspection Fee for Temp. Affiliation PG",
+        "category": "NONAUT",
+        "feeAmount": 10000,
+        "totalDemand": 80000,
+        "totalCollection": 80000,
+        "totalDue": 0,
+        "dateOfCredit": "21.04.2023"
+      },
+      {
+        "sno": 5,
+        "description": "Inspection Fee for Permanent Affiliation UG",
+        "category": "AUT",
+        "feeAmount": 40000,
+        "totalDemand": 280000,
+        "totalCollection": 280000,
+        "totalDue": 0,
+        "dateOfCredit": "25.04.2023"
+      },
+      {
+        "sno": 6,
+        "description": "M.Tech / M.Pharmacy per course",
+        "category": "AUT",
+        "feeAmount": 50000,
+        "totalDemand": 300000,
+        "totalCollection": 300000,
+        "totalDue": 0,
+        "dateOfCredit": "01.05.2023"
+      },
+      {
+        "sno": 7,
+        "description": "Affiliation Fee \u2014 Year 1 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 10500,
+        "totalCollection": 10500,
+        "totalDue": 0,
+        "dateOfCredit": "10.05.2023"
+      },
+      {
+        "sno": 8,
+        "description": "Affiliation Fee \u2014 Year 2 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": 21000,
+        "totalDue": 0,
+        "dateOfCredit": "10.05.2023"
+      },
+      {
+        "sno": 9,
+        "description": "Affiliation Fee \u2014 Year 3 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": 21000,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 10,
+        "description": "Affiliation Fee \u2014 Year 4 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 11,
+        "description": "Common Service Fee \u2014 IV Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1620600,
+        "totalCollection": 1620600,
+        "totalDue": 0,
+        "dateOfCredit": "15.06.2023"
+      },
+      {
+        "sno": 12,
+        "description": "Common Service Fee \u2014 III Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1598400,
+        "totalCollection": 1598400,
+        "totalDue": 0,
+        "dateOfCredit": "15.06.2023"
+      },
+      {
+        "sno": 13,
+        "description": "Common Service Fee \u2014 II Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1350500,
+        "totalCollection": 1350500,
+        "totalDue": 0,
+        "dateOfCredit": null
+      }
+    ]
+  },
+  {
+    "code": "JNTUV-006",
+    "name": "Dadi Institute of Engineering & Technology",
+    "district": "Vizianagaram",
+    "year": "2006",
+    "type": "AUT",
+    "category": "Engineering",
+    "programme": "Both",
+    "website": "https://www.diet.ac.in",
+    "naac": "B",
+    "branches": [
+      { "level": "Diploma", "course": "Computer Engineering", "intake": 120 },
+      { "level": "Diploma", "course": "Electrical and Electronics Engineering", "intake": 60 },
+      { "level": "Diploma", "course": "Electronics & Communication Engg", "intake": 60 },
+      { "level": "UG", "course": "Artificial Intelligence (AI)", "intake": 60 },
+      { "level": "UG", "course": "Civil Engineering", "intake": 60 },
+      { "level": "UG", "course": "Computer Science and Engineering", "intake": 480 },
+      { "level": "UG", "course": "Computer Science and Engineering (Data Science)", "intake": 60 },
+      { "level": "UG", "course": "Computer Science and Engineering (Artificial Intelligence and Machine Learning)", "intake": 120 },
+      { "level": "UG", "course": "Electrical and Electronics Engineering", "intake": 60 },
+      { "level": "UG", "course": "Electronics & Communication Engg", "intake": 120 },
+      { "level": "UG", "course": "Electronics and Computer Engineering", "intake": 60 },
+      { "level": "UG", "course": "BCA", "intake": 60 },
+      { "level": "PG", "course": "MBA", "intake": 60 },
+      { "level": "PG", "course": "MCA", "intake": 120 },
+      { "level": "PG", "course": "Computer Science and Engineering", "intake": 24 },
+      { "level": "PG", "course": "VLSI Design", "intake": 18 },
+      { "level": "PG", "course": "Power and Industrial Drives", "intake": 18 }
+    ],
+
+    "fees": [
+      {
+        "sno": 1,
+        "description": "Application Processing Fee (UG/PG)",
+        "category": "ALL",
+        "feeAmount": 750,
+        "totalDemand": 750,
+        "totalCollection": 675,
+        "totalDue": 75,
+        "dateOfCredit": "12.04.2023"
+      },
+      {
+        "sno": 2,
+        "description": "Application Processing Fee (Both UG & PG)",
+        "category": "ALL",
+        "feeAmount": 1000,
+        "totalDemand": 1000,
+        "totalCollection": 900,
+        "totalDue": 100,
+        "dateOfCredit": "12.04.2023"
+      },
+      {
+        "sno": 3,
+        "description": "Inspection Fee for Temp. Affiliation UG (4 courses)",
+        "category": "NONAUT",
+        "feeAmount": 20000,
+        "totalDemand": 23000,
+        "totalCollection": 20700,
+        "totalDue": 2300,
+        "dateOfCredit": "20.04.2023"
+      },
+      {
+        "sno": 4,
+        "description": "Inspection Fee for Temp. Affiliation PG",
+        "category": "NONAUT",
+        "feeAmount": 10000,
+        "totalDemand": 80000,
+        "totalCollection": 72000,
+        "totalDue": 8000,
+        "dateOfCredit": "21.04.2023"
+      },
+      {
+        "sno": 5,
+        "description": "Inspection Fee for Permanent Affiliation UG",
+        "category": "AUT",
+        "feeAmount": 40000,
+        "totalDemand": 280000,
+        "totalCollection": 252000,
+        "totalDue": 28000,
+        "dateOfCredit": "25.04.2023"
+      },
+      {
+        "sno": 6,
+        "description": "M.Tech / M.Pharmacy per course",
+        "category": "AUT",
+        "feeAmount": 50000,
+        "totalDemand": 300000,
+        "totalCollection": 270000,
+        "totalDue": 30000,
+        "dateOfCredit": "01.05.2023"
+      },
+      {
+        "sno": 7,
+        "description": "Affiliation Fee \u2014 Year 1 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 10500,
+        "totalCollection": 9450,
+        "totalDue": 1050,
+        "dateOfCredit": "10.05.2023"
+      },
+      {
+        "sno": 8,
+        "description": "Affiliation Fee \u2014 Year 2 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": 18900,
+        "totalDue": 2100,
+        "dateOfCredit": "10.05.2023"
+      },
+      {
+        "sno": 9,
+        "description": "Affiliation Fee \u2014 Year 3 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": 18900,
+        "totalDue": 2100,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 10,
+        "description": "Affiliation Fee \u2014 Year 4 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 11,
+        "description": "Common Service Fee \u2014 IV Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1620600,
+        "totalCollection": 1458540,
+        "totalDue": 162060,
+        "dateOfCredit": "15.06.2023"
+      },
+      {
+        "sno": 12,
+        "description": "Common Service Fee \u2014 III Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1598400,
+        "totalCollection": 1438560,
+        "totalDue": 159840,
+        "dateOfCredit": "15.06.2023"
+      },
+      {
+        "sno": 13,
+        "description": "Common Service Fee \u2014 II Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1350500,
+        "totalCollection": 1215450,
+        "totalDue": 135050,
+        "dateOfCredit": null
+      }
+    ]
+  },
+  {
+    "code": "JNTUV-007",
+    "name": "Vignan's Institute of Information Technology",
+    "district": "Visakhapatnam",
+    "year": "2002",
+    "type": "AUT",
+    "category": "Engineering",
+    "programme": "Both",
+    "website": "https://www.vignanits.ac.in",
+    "naac": "A",
+    "branches": [
+      {
+        "level": "UG",
+        "course": "Artificial Intelligence And Data Science",
+        "intake": 240
+      },
+      {
+        "level": "UG",
+        "course": "Civil Engineering",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science And Engineering",
+        "intake": 540
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science And Engineering (Artificial Intelligence)",
+        "intake": 240
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science And Engineering (Cyber Security)",
+        "intake": 180
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science And Engineering (Data Science)",
+        "intake": 180
+      },
+      {
+        "level": "UG",
+        "course": "Electrical And Electronics Engineering",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Electronics & Communication Engg",
+        "intake": 360
+      },
+      {
+        "level": "UG",
+        "course": "Electronics And Computer Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Information Technology",
+        "intake": 180
+      },
+      {
+        "level": "UG",
+        "course": "Mechanical Engineering",
+        "intake": 180
+      },
+      {
+        "level": "PG",
+        "course": "Power And Industrial Drives",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "Electronics & Communication Engg",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "Computer Science And Engineering",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "Artificial Intelligence And Machine Learning",
+        "intake": 9
+      },
+      {
+        "level": "PG",
+        "course": "Vlsi And Embedded Systems",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "Information Technology",
+        "intake": 9
+      },
+      {
+        "level": "PG",
+        "course": "Machine Design",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "Transportation Engineering",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "MBA",
+        "intake": 180
+      },
+      {
+        "level": "PG",
+        "course": "MCA",
+        "intake": 180
+      }
+    ],
+    "fees": [
+      {
+        "sno": 1,
+        "description": "Application Processing Fee (UG/PG)",
+        "category": "ALL",
+        "feeAmount": 750,
+        "totalDemand": 750,
+        "totalCollection": 225,
+        "totalDue": 525,
+        "dateOfCredit": "12.04.2023"
+      },
+      {
+        "sno": 2,
+        "description": "Application Processing Fee (Both UG & PG)",
+        "category": "ALL",
+        "feeAmount": 1000,
+        "totalDemand": 1000,
+        "totalCollection": 300,
+        "totalDue": 700,
+        "dateOfCredit": "12.04.2023"
+      },
+      {
+        "sno": 3,
+        "description": "Inspection Fee for Temp. Affiliation UG (4 courses)",
+        "category": "NONAUT",
+        "feeAmount": 20000,
+        "totalDemand": 23000,
+        "totalCollection": 6900,
+        "totalDue": 16100,
+        "dateOfCredit": "20.04.2023"
+      },
+      {
+        "sno": 4,
+        "description": "Inspection Fee for Temp. Affiliation PG",
+        "category": "NONAUT",
+        "feeAmount": 10000,
+        "totalDemand": 80000,
+        "totalCollection": 24000,
+        "totalDue": 56000,
+        "dateOfCredit": "21.04.2023"
+      },
+      {
+        "sno": 5,
+        "description": "Inspection Fee for Permanent Affiliation UG",
+        "category": "AUT",
+        "feeAmount": 40000,
+        "totalDemand": 280000,
+        "totalCollection": 84000,
+        "totalDue": 196000,
+        "dateOfCredit": "25.04.2023"
+      },
+      {
+        "sno": 6,
+        "description": "M.Tech / M.Pharmacy per course",
+        "category": "AUT",
+        "feeAmount": 50000,
+        "totalDemand": 300000,
+        "totalCollection": 90000,
+        "totalDue": 210000,
+        "dateOfCredit": "01.05.2023"
+      },
+      {
+        "sno": 7,
+        "description": "Affiliation Fee \u2014 Year 1 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 10500,
+        "totalCollection": 3150,
+        "totalDue": 7350,
+        "dateOfCredit": "10.05.2023"
+      },
+      {
+        "sno": 8,
+        "description": "Affiliation Fee \u2014 Year 2 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": 6300,
+        "totalDue": 14700,
+        "dateOfCredit": "10.05.2023"
+      },
+      {
+        "sno": 9,
+        "description": "Affiliation Fee \u2014 Year 3 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": 6300,
+        "totalDue": 14701,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 10,
+        "description": "Affiliation Fee \u2014 Year 4 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 11,
+        "description": "Common Service Fee \u2014 IV Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1620600,
+        "totalCollection": 486180,
+        "totalDue": 1134420,
+        "dateOfCredit": "15.06.2023"
+      },
+      {
+        "sno": 12,
+        "description": "Common Service Fee \u2014 III Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1598400,
+        "totalCollection": 479520,
+        "totalDue": 1118880,
+        "dateOfCredit": "15.06.2023"
+      },
+      {
+        "sno": 13,
+        "description": "Common Service Fee \u2014 II Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1350500,
+        "totalCollection": 405150,
+        "totalDue": 945350,
+        "dateOfCredit": null
+      }
+    ]
+  },
+  {
+    "code": "JNTUV-008",
+    "name": "Raghu Engineering College",
+    "district": "Srikakulam",
+    "year": "2009",
+    "type": "AUT",
+    "category": "Engineering",
+    "programme": "Both",
+    "website": "https://www.raghuenggcollege.in",
+    "naac": "B+",
+    "branches": [
+      {
+        "level": "UG",
+        "course": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science & Engineering",
+        "intake": 1200
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science And Engineering (Cyber Security)",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science And Engineering (Data Science)",
+        "intake": 360
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science And Engineering (Iot)",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+        "intake": 360
+      },
+      {
+        "level": "UG",
+        "course": "Electrical And Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Electronics & Communication Engg",
+        "intake": 360
+      },
+      {
+        "level": "UG",
+        "course": "Mechanical Engineering",
+        "intake": 240
+      },
+      {
+        "level": "PG",
+        "course": "Embedded Systems",
+        "intake": 9
+      },
+      {
+        "level": "PG",
+        "course": "Cad Cam",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "Computer Science And Engineering",
+        "intake": 36
+      },
+      {
+        "level": "PG",
+        "course": "Power Electronics",
+        "intake": 36
+      },
+      {
+        "level": "PG",
+        "course": "Machine Design",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "Embedded System And Vlsi",
+        "intake": 18
+      }
+    ],
+    "fees": [
+      {
+        "sno": 1,
+        "description": "Application Processing Fee (UG/PG)",
+        "category": "ALL",
+        "feeAmount": 750,
+        "totalDemand": 750,
+        "totalCollection": 563,
+        "totalDue": 187,
+        "dateOfCredit": "12.04.2023"
+      },
+      {
+        "sno": 2,
+        "description": "Application Processing Fee (Both UG & PG)",
+        "category": "ALL",
+        "feeAmount": 1000,
+        "totalDemand": 1000,
+        "totalCollection": 750,
+        "totalDue": 250,
+        "dateOfCredit": "12.04.2023"
+      },
+      {
+        "sno": 3,
+        "description": "Inspection Fee for Temp. Affiliation UG (4 courses)",
+        "category": "NONAUT",
+        "feeAmount": 20000,
+        "totalDemand": 23000,
+        "totalCollection": 17250,
+        "totalDue": 5750,
+        "dateOfCredit": "20.04.2023"
+      },
+      {
+        "sno": 4,
+        "description": "Inspection Fee for Temp. Affiliation PG",
+        "category": "NONAUT",
+        "feeAmount": 10000,
+        "totalDemand": 80000,
+        "totalCollection": 60000,
+        "totalDue": 20000,
+        "dateOfCredit": "21.04.2023"
+      },
+      {
+        "sno": 5,
+        "description": "Inspection Fee for Permanent Affiliation UG",
+        "category": "AUT",
+        "feeAmount": 40000,
+        "totalDemand": 280000,
+        "totalCollection": 210000,
+        "totalDue": 70000,
+        "dateOfCredit": "25.04.2023"
+      },
+      {
+        "sno": 6,
+        "description": "M.Tech / M.Pharmacy per course",
+        "category": "AUT",
+        "feeAmount": 50000,
+        "totalDemand": 300000,
+        "totalCollection": 225000,
+        "totalDue": 75000,
+        "dateOfCredit": "01.05.2023"
+      },
+      {
+        "sno": 7,
+        "description": "Affiliation Fee \u2014 Year 1 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 10500,
+        "totalCollection": 7875,
+        "totalDue": 2625,
+        "dateOfCredit": "10.05.2023"
+      },
+      {
+        "sno": 8,
+        "description": "Affiliation Fee \u2014 Year 2 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": 15750,
+        "totalDue": 5250,
+        "dateOfCredit": "10.05.2023"
+      },
+      {
+        "sno": 9,
+        "description": "Affiliation Fee \u2014 Year 3 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": 15750,
+        "totalDue": 5250,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 10,
+        "description": "Affiliation Fee \u2014 Year 4 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 11,
+        "description": "Common Service Fee \u2014 IV Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1620600,
+        "totalCollection": 1215450,
+        "totalDue": 405150,
+        "dateOfCredit": "15.06.2023"
+      },
+      {
+        "sno": 12,
+        "description": "Common Service Fee \u2014 III Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1598400,
+        "totalCollection": 1198800,
+        "totalDue": 399600,
+        "dateOfCredit": "15.06.2023"
+      },
+      {
+        "sno": 13,
+        "description": "Common Service Fee \u2014 II Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1350500,
+        "totalCollection": 1012875,
+        "totalDue": 337625,
+        "dateOfCredit": null
+      }
+    ]
+  },
+  {
+    "code": "JNTUV-010",
+    "name": "Aditya Institute of Technology and Management",
+    "district": "West Godavari",
+    "year": "2013",
+    "type": "AUT",
+    "category": "Engineering",
+    "programme": "Both",
+    "website": "https://www.aitam.edu.in",
+    "naac": "A+",
+    "branches": [
+      {
+        "level": "Diploma",
+        "course": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "level": "Diploma",
+        "course": "Computer Science And Engineering",
+        "intake": 60
+      },
+      {
+        "level": "Diploma",
+        "course": "Electrical And Electronics Engineering",
+        "intake": 120
+      },
+      {
+        "level": "Diploma",
+        "course": "Electronics & Communication Engg",
+        "intake": 120
+      },
+      {
+        "level": "Diploma",
+        "course": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Civil Engineering",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science And Engineering",
+        "intake": 360
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science And Engineering (Artificial Intelligence And Machine Learning)",
+        "intake": 240
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science And Engineering (Cyber Security)",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science And Engineering (Data Science)",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Electrical And Electronics Engineering",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Electronics & Communication Engg",
+        "intake": 300
+      },
+      {
+        "level": "UG",
+        "course": "Information Technology",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Mechanical Engineering",
+        "intake": 120
+      },
+      {
+        "level": "PG",
+        "course": "Vlsi System Design",
+        "intake": 12
+      },
+      {
+        "level": "PG",
+        "course": "Computer Science And Engineering",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "Structural Engineering",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "Computer Integrated Manufacturin G",
+        "intake": 12
+      },
+      {
+        "level": "PG",
+        "course": "Power Systems And Power Electronics",
+        "intake": 12
+      }
+    ],
+    "fees": [
+      {
+        "sno": 1,
+        "description": "Application Processing Fee (UG/PG)",
+        "category": "ALL",
+        "feeAmount": 750,
+        "totalDemand": 750,
+        "totalCollection": 750,
+        "totalDue": 0,
+        "dateOfCredit": "12.04.2023"
+      },
+      {
+        "sno": 2,
+        "description": "Application Processing Fee (Both UG & PG)",
+        "category": "ALL",
+        "feeAmount": 1000,
+        "totalDemand": 1000,
+        "totalCollection": 1000,
+        "totalDue": 0,
+        "dateOfCredit": "12.04.2023"
+      },
+      {
+        "sno": 3,
+        "description": "Inspection Fee for Temp. Affiliation UG (4 courses)",
+        "category": "NONAUT",
+        "feeAmount": 20000,
+        "totalDemand": 23000,
+        "totalCollection": 23000,
+        "totalDue": 0,
+        "dateOfCredit": "20.04.2023"
+      },
+      {
+        "sno": 4,
+        "description": "Inspection Fee for Temp. Affiliation PG",
+        "category": "NONAUT",
+        "feeAmount": 10000,
+        "totalDemand": 80000,
+        "totalCollection": 80000,
+        "totalDue": 0,
+        "dateOfCredit": "21.04.2023"
+      },
+      {
+        "sno": 5,
+        "description": "Inspection Fee for Permanent Affiliation UG",
+        "category": "AUT",
+        "feeAmount": 40000,
+        "totalDemand": 280000,
+        "totalCollection": 280000,
+        "totalDue": 0,
+        "dateOfCredit": "25.04.2023"
+      },
+      {
+        "sno": 6,
+        "description": "M.Tech / M.Pharmacy per course",
+        "category": "AUT",
+        "feeAmount": 50000,
+        "totalDemand": 300000,
+        "totalCollection": 300000,
+        "totalDue": 0,
+        "dateOfCredit": "01.05.2023"
+      },
+      {
+        "sno": 7,
+        "description": "Affiliation Fee \u2014 Year 1 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 10500,
+        "totalCollection": 10500,
+        "totalDue": 0,
+        "dateOfCredit": "10.05.2023"
+      },
+      {
+        "sno": 8,
+        "description": "Affiliation Fee \u2014 Year 2 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": 21000,
+        "totalDue": 0,
+        "dateOfCredit": "10.05.2023"
+      },
+      {
+        "sno": 9,
+        "description": "Affiliation Fee \u2014 Year 3 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": 21000,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 10,
+        "description": "Affiliation Fee \u2014 Year 4 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 11,
+        "description": "Common Service Fee \u2014 IV Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1620600,
+        "totalCollection": 1620600,
+        "totalDue": 0,
+        "dateOfCredit": "15.06.2023"
+      },
+      {
+        "sno": 12,
+        "description": "Common Service Fee \u2014 III Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1598400,
+        "totalCollection": 1598400,
+        "totalDue": 0,
+        "dateOfCredit": "15.06.2023"
+      },
+      {
+        "sno": 13,
+        "description": "Common Service Fee \u2014 II Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1350500,
+        "totalCollection": 1350500,
+        "totalDue": 0,
+        "dateOfCredit": null
+      }
+    ]
+  },
+  {
+    "code": "JNTUV-011",
+    "name": "All Saints P.G. College",
+    "district": "Visakhapatnam",
+    "year": "1999",
+    "type": "NONAUT",
+    "category": "Engineering",
+    "programme": "PG",
+    "website": null,
+    "naac": null,
+    "branches": [
+      {
+        "level": "PG",
+        "course": "MBA",
+        "intake": 120
+      }
+    ],
+    "fees": [
+      {
+        "sno": 1,
+        "description": "Application Processing Fee (UG/PG)",
+        "category": "ALL",
+        "feeAmount": 750,
+        "totalDemand": 750,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 2,
+        "description": "Application Processing Fee (Both UG & PG)",
+        "category": "ALL",
+        "feeAmount": 1000,
+        "totalDemand": 1000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 3,
+        "description": "Inspection Fee for Temp. Affiliation UG (4 courses)",
+        "category": "NONAUT",
+        "feeAmount": 20000,
+        "totalDemand": 23000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 4,
+        "description": "Inspection Fee for Temp. Affiliation PG",
+        "category": "NONAUT",
+        "feeAmount": 10000,
+        "totalDemand": 80000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 5,
+        "description": "Inspection Fee for Permanent Affiliation UG",
+        "category": "AUT",
+        "feeAmount": 40000,
+        "totalDemand": 280000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 6,
+        "description": "M.Tech / M.Pharmacy per course",
+        "category": "AUT",
+        "feeAmount": 50000,
+        "totalDemand": 300000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 7,
+        "description": "Affiliation Fee \u2014 Year 1 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 10500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 8,
+        "description": "Affiliation Fee \u2014 Year 2 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 9,
+        "description": "Affiliation Fee \u2014 Year 3 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 10,
+        "description": "Affiliation Fee \u2014 Year 4 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 11,
+        "description": "Common Service Fee \u2014 IV Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1620600,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 12,
+        "description": "Common Service Fee \u2014 III Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1598400,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 13,
+        "description": "Common Service Fee \u2014 II Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1350500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      }
+    ]
+  },
+  {
+    "code": "JNTUV-012",
+    "name": "Avanthi Institute of Engineering & Technology, Narsipatnam",
+    "district": "Visakhapatnam",
+    "year": "1999",
+    "type": "AUT",
+    "category": "Engineering",
+    "programme": "Both",
+    "website": null,
+    "naac": null,
+    "branches": [
+      {
+        "level": "Diploma",
+        "course": "Computer Engineering",
+        "intake": 120
+      },
+      {
+        "level": "Diploma",
+        "course": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "level": "Diploma",
+        "course": "Electronics & Communication Engg",
+        "intake": 60
+      },
+      {
+        "level": "Diploma",
+        "course": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering",
+        "intake": 420
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering (Data Science)",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Electronics & Communication Engg",
+        "intake": 180
+      },
+      {
+        "level": "UG",
+        "course": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "level": "PG",
+        "course": "Digital Electronics and Communication Systems",
+        "intake": 9
+      },
+      {
+        "level": "PG",
+        "course": "Computer Science and Engineering",
+        "intake": 24
+      },
+      {
+        "level": "PG",
+        "course": "VLSI Design",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "Power Electronics",
+        "intake": 24
+      },
+      {
+        "level": "PG",
+        "course": "MBA",
+        "intake": 180
+      },
+      {
+        "level": "PG",
+        "course": "MCA",
+        "intake": 120
+      }
+    ],
+    "fees": [
+      {
+        "sno": 1,
+        "description": "Application Processing Fee (UG/PG)",
+        "category": "ALL",
+        "feeAmount": 750,
+        "totalDemand": 750,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      }
+    ]
+  },
+  {
+    "code": "JNTUV-013",
+    "name": "Chaitanya Engineering College",
+    "district": "Visakhapatnam",
+    "year": "2002",
+    "type": "NONAUT",
+    "category": "Engineering",
+    "programme": "Both",
+    "website": null,
+    "naac": null,
+    "branches": [
+      {
+        "level": "Diploma",
+        "course": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "level": "Diploma",
+        "course": "Computer Engineering",
+        "intake": 180
+      },
+      {
+        "level": "Diploma",
+        "course": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "level": "Diploma",
+        "course": "Electronics & Communication Engineering",
+        "intake": 120
+      },
+      {
+        "level": "Diploma",
+        "course": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Artificial Intelligence (AI) and Data Science",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science & Engineering",
+        "intake": 300
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering (Artificial Intelligence)",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Electronics & Communication Engg",
+        "intake": 180
+      },
+      {
+        "level": "UG",
+        "course": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "level": "PG",
+        "course": "Structural Engineering",
+        "intake": 12
+      },
+      {
+        "level": "PG",
+        "course": "Digital Electronics and Communication Systems",
+        "intake": 12
+      },
+      {
+        "level": "PG",
+        "course": "Computer Science & Engineering",
+        "intake": 12
+      },
+      {
+        "level": "PG",
+        "course": "MBA",
+        "intake": 60
+      },
+      {
+        "level": "PG",
+        "course": "Machine Design",
+        "intake": 12
+      },
+      {
+        "level": "PG",
+        "course": "MCA",
+        "intake": 60
+      }
+    ],
+    "fees": []
+  },
+  {
+    "code": "JNTUV-014",
+    "name": "Gonna Institute of Information Technology and Sciences",
+    "district": "Visakhapatnam",
+    "year": "2009",
+    "type": "NONAUT",
+    "category": "Engineering",
+    "programme": "Both",
+    "website": null,
+    "naac": null,
+    "branches": [
+      {
+        "level": "Diploma",
+        "course": "Civil Engineering",
+        "intake": 30
+      },
+      {
+        "level": "Diploma",
+        "course": "Computer Science & Engineering",
+        "intake": 60
+      },
+      {
+        "level": "Diploma",
+        "course": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "level": "Diploma",
+        "course": "Electronics and Communication Engineering",
+        "intake": 30
+      },
+      {
+        "level": "Diploma",
+        "course": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Civil Engineering",
+        "intake": 30
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Electrical and Electronics Engineering",
+        "intake": 30
+      },
+      {
+        "level": "UG",
+        "course": "Electronics and Communications Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "level": "PG",
+        "course": "CAD/CAM",
+        "intake": 24
+      },
+      {
+        "level": "PG",
+        "course": "Power Electronics",
+        "intake": 24
+      },
+      {
+        "level": "PG",
+        "course": "Computer Science and Engineering",
+        "intake": 12
+      },
+      {
+        "level": "PG",
+        "course": "VLSI System Design",
+        "intake": 24
+      },
+      {
+        "level": "PG",
+        "course": "MBA (General Management)",
+        "intake": 240
+      },
+      {
+        "level": "PG",
+        "course": "MCA",
+        "intake": 60
+      }
+    ],
+    "fees": []
+  },
+  {
+    "code": "JNTUV-015",
+    "name": "Miracle Educational Society Group of Institutions",
+    "district": "Vizianagaram",
+    "year": "2009",
+    "type": "AUT",
+    "category": "Engineering",
+    "programme": "Both",
+    "website": null,
+    "naac": null,
+    "branches": [
+      {
+        "level": "UG",
+        "course": "Artificial Intelligence and Data Science",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Civil Engineering",
+        "intake": 30
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering",
+        "intake": 300
+      },
+      {
+        "level": "UG",
+        "course": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Electronics & Communication Engg",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Mechanical Engineering",
+        "intake": 30
+      },
+      {
+        "level": "PG",
+        "course": "MBA",
+        "intake": 90
+      },
+      {
+        "level": "PG",
+        "course": "MCA",
+        "intake": 120
+      },
+      {
+        "level": "PG",
+        "course": "Computer Science & Engineering",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "VLSI and Embedded Systems",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "Structural Engineering",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "Artificial Intelligence and Data Science",
+        "intake": 18
+      }
+    ],
+    "fees": []
+  },
+  {
+    "code": "JNTUV-016",
+    "name": "N S Raju Institute of Engineering & Technology",
+    "district": "Visakhapatnam",
+    "year": "2008",
+    "type": "NONAUT",
+    "category": "Engineering",
+    "programme": "Both",
+    "website": null,
+    "naac": null,
+    "branches": [
+      {
+        "level": "Diploma",
+        "course": "Electrical and Electronics Engineering",
+        "intake": 30
+      },
+      {
+        "level": "Diploma",
+        "course": "Mechanical Engineering",
+        "intake": 30
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Electrical and Electronics Engineering",
+        "intake": 30
+      },
+      {
+        "level": "UG",
+        "course": "Electronics & Communication Engg",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Mechanical Engineering",
+        "intake": 30
+      },
+      {
+        "level": "PG",
+        "course": "MBA",
+        "intake": 60
+      }
+    ],
+    "fees": []
+  },
+  {
+    "code": "JNTUV-017",
+    "name": "Nadimpalli Satyanarayana Raju Institute of Technology",
+    "district": "Visakhapatnam",
+    "year": "2008",
+    "type": "AUT",
+    "category": "Engineering",
+    "programme": "Both",
+    "website": null,
+    "naac": null,
+    "branches": [
+      {
+        "level": "UG",
+        "course": "Civil Engineering",
+        "intake": 30
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering",
+        "intake": 360
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering (Data Science)",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+        "intake": 240
+      },
+      {
+        "level": "UG",
+        "course": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Electronics & Communication Engg",
+        "intake": 300
+      },
+      {
+        "level": "UG",
+        "course": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "level": "PG",
+        "course": "Thermal Engineering",
+        "intake": 12
+      },
+      {
+        "level": "PG",
+        "course": "Power Systems Control and Automation Engineering",
+        "intake": 12
+      },
+      {
+        "level": "PG",
+        "course": "MBA",
+        "intake": 120
+      },
+      {
+        "level": "PG",
+        "course": "MCA",
+        "intake": 120
+      },
+      {
+        "level": "PG",
+        "course": "Computer Science and Engineering",
+        "intake": 12
+      },
+      {
+        "level": "PG",
+        "course": "VLSI Design and Embedded Systems",
+        "intake": 12
+      },
+      {
+        "level": "UG",
+        "course": "BCA",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "BBA",
+        "intake": 60
+      }
+    ],
+    "fees": []
+  },
+  {
+    "code": "JNTUV-018",
+    "name": "Avanthi's Research & Technological Academy",
+    "district": "Vizianagaram",
+    "year": "2008",
+    "type": "NONAUT",
+    "category": "Engineering",
+    "programme": "Both",
+    "website": null,
+    "naac": null,
+    "branches": [
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering",
+        "intake": 180
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering (Cyber Security)",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering (Data Science)",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Electronics and Communications Engineering",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "level": "PG",
+        "course": "MBA",
+        "intake": 120
+      },
+      {
+        "level": "PG",
+        "course": "Power Electronics",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "CAD/CAM",
+        "intake": 18
+      }
+    ],
+    "fees": []
+  },
+  {
+    "code": "JNTUV-019",
+    "name": "Simhadhri Educational Society Group of Institutions",
+    "district": "Visakhapatnam",
+    "year": "2009",
+    "type": "NONAUT",
+    "category": "Engineering",
+    "programme": "Both",
+    "website": null,
+    "naac": null,
+    "branches": [
+      {
+        "level": "UG",
+        "course": "Computer Science & Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Electrical Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Electronics & Communication Engg",
+        "intake": 30
+      },
+      {
+        "level": "UG",
+        "course": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "level": "PG",
+        "course": "MBA",
+        "intake": 90
+      }
+    ],
+    "fees": []
+  },
+  {
+    "code": "JNTUV-020",
+    "name": "Avanthi's St. Theressa Institute of Engineering and Technology, Garividi",
+    "district": "Vizianagaram",
+    "year": "2001",
+    "type": "NONAUT",
+    "category": "Engineering",
+    "programme": "Both",
+    "website": null,
+    "naac": null,
+    "branches": [
+      {
+        "level": "Diploma",
+        "course": "Computer Science and Engineering",
+        "intake": 120
+      },
+      {
+        "level": "Diploma",
+        "course": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "level": "Diploma",
+        "course": "Electronics & Communication Engg",
+        "intake": 60
+      },
+      {
+        "level": "Diploma",
+        "course": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering",
+        "intake": 300
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Electronics and Communications Engineering",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "level": "PG",
+        "course": "Power Electronics and Electrical Drives",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "VLSI System Design",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "Computer Science & Engineering",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "MBA",
+        "intake": 120
+      },
+      {
+        "level": "PG",
+        "course": "MCA",
+        "intake": 120
+      }
+    ],
+    "fees": []
+  },
+  {
+    "code": "JNTUV-021",
+    "name": "Sri Sivani College of Engineering",
+    "district": "Srikakulam",
+    "year": "2006",
+    "type": "AUT",
+    "category": "Engineering",
+    "programme": "Both",
+    "website": null,
+    "naac": null,
+    "branches": [
+      {
+        "level": "Diploma",
+        "course": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "level": "Diploma",
+        "course": "Computer Science and Engineering",
+        "intake": 120
+      },
+      {
+        "level": "Diploma",
+        "course": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "level": "Diploma",
+        "course": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Artificial Intelligence and Machine Learning",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science & Engineering",
+        "intake": 180
+      },
+      {
+        "level": "UG",
+        "course": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Electronics and Communications Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "level": "PG",
+        "course": "MBA",
+        "intake": 60
+      },
+      {
+        "level": "PG",
+        "course": "VLSI",
+        "intake": 12
+      },
+      {
+        "level": "PG",
+        "course": "Computer Science & Engineering",
+        "intake": 12
+      },
+      {
+        "level": "PG",
+        "course": "Power Electronics",
+        "intake": 12
+      }
+    ],
+    "fees": [
+      {
+        "sno": 1,
+        "description": "Application Processing Fee (UG/PG)",
+        "category": "ALL",
+        "feeAmount": 750,
+        "totalDemand": 750,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 2,
+        "description": "Application Processing Fee (Both UG & PG)",
+        "category": "ALL",
+        "feeAmount": 1000,
+        "totalDemand": 1000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 3,
+        "description": "Inspection Fee for Temp. Affiliation UG (4 courses)",
+        "category": "NONAUT",
+        "feeAmount": 20000,
+        "totalDemand": 23000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 4,
+        "description": "Inspection Fee for Temp. Affiliation PG",
+        "category": "NONAUT",
+        "feeAmount": 10000,
+        "totalDemand": 80000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 5,
+        "description": "Inspection Fee for Permanent Affiliation UG",
+        "category": "AUT",
+        "feeAmount": 40000,
+        "totalDemand": 280000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 6,
+        "description": "M.Tech / M.Pharmacy per course",
+        "category": "AUT",
+        "feeAmount": 50000,
+        "totalDemand": 300000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 7,
+        "description": "Affiliation Fee \u2014 Year 1 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 10500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 8,
+        "description": "Affiliation Fee \u2014 Year 2 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 9,
+        "description": "Affiliation Fee \u2014 Year 3 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 10,
+        "description": "Affiliation Fee \u2014 Year 4 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 11,
+        "description": "Common Service Fee \u2014 IV Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1620600,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 12,
+        "description": "Common Service Fee \u2014 III Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1598400,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 13,
+        "description": "Common Service Fee \u2014 II Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1350500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      }
+    ]
+  },
+  {
+    "code": "JNTUV-022",
+    "name": "Vignan's Institute of Engineering for Women",
+    "district": "Visakhapatnam",
+    "year": "2008",
+    "type": "AUT",
+    "category": "Engineering",
+    "programme": "Both",
+    "website": null,
+    "naac": null,
+    "branches": [
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering",
+        "intake": 360
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering (Artificial Intelligence)",
+        "intake": 180
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering (Cyber Security)",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering (Data Science)",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Electrical and Electronics Engineering",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Electronics & Communication Engg",
+        "intake": 240
+      },
+      {
+        "level": "UG",
+        "course": "Information Technology",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Mechanical Engineering",
+        "intake": 30
+      },
+      {
+        "level": "PG",
+        "course": "Power and Industrial Drives",
+        "intake": 9
+      },
+      {
+        "level": "PG",
+        "course": "CAD/CAM",
+        "intake": 9
+      },
+      {
+        "level": "PG",
+        "course": "Computer Science and Engineering",
+        "intake": 9
+      },
+      {
+        "level": "PG",
+        "course": "MBA",
+        "intake": 120
+      },
+      {
+        "level": "PG",
+        "course": "Digital Electronics and Communication Systems",
+        "intake": 9
+      },
+      {
+        "level": "PG",
+        "course": "VLSI and Embedded Systems",
+        "intake": 9
+      },
+      {
+        "level": "PG",
+        "course": "MCA",
+        "intake": 120
+      }
+    ],
+    "fees": [
+      {
+        "sno": 1,
+        "description": "Application Processing Fee (UG/PG)",
+        "category": "ALL",
+        "feeAmount": 750,
+        "totalDemand": 750,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 2,
+        "description": "Application Processing Fee (Both UG & PG)",
+        "category": "ALL",
+        "feeAmount": 1000,
+        "totalDemand": 1000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 3,
+        "description": "Inspection Fee for Temp. Affiliation UG (4 courses)",
+        "category": "NONAUT",
+        "feeAmount": 20000,
+        "totalDemand": 23000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 4,
+        "description": "Inspection Fee for Temp. Affiliation PG",
+        "category": "NONAUT",
+        "feeAmount": 10000,
+        "totalDemand": 80000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 5,
+        "description": "Inspection Fee for Permanent Affiliation UG",
+        "category": "AUT",
+        "feeAmount": 40000,
+        "totalDemand": 280000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 6,
+        "description": "M.Tech / M.Pharmacy per course",
+        "category": "AUT",
+        "feeAmount": 50000,
+        "totalDemand": 300000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 7,
+        "description": "Affiliation Fee \u2014 Year 1 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 10500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 8,
+        "description": "Affiliation Fee \u2014 Year 2 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 9,
+        "description": "Affiliation Fee \u2014 Year 3 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 10,
+        "description": "Affiliation Fee \u2014 Year 4 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 11,
+        "description": "Common Service Fee \u2014 IV Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1620600,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 12,
+        "description": "Common Service Fee \u2014 III Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1598400,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 13,
+        "description": "Common Service Fee \u2014 II Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1350500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      }
+    ]
+  },
+  {
+    "code": "JNTUV-023",
+    "name": "Visakha Institute of Engineering & Technology",
+    "district": "Visakhapatnam",
+    "year": "2008",
+    "type": "AUT",
+    "category": "Engineering",
+    "programme": "Both",
+    "website": null,
+    "naac": null,
+    "branches": [
+      {
+        "level": "Diploma",
+        "course": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "level": "Diploma",
+        "course": "Computer Engineering",
+        "intake": 240
+      },
+      {
+        "level": "Diploma",
+        "course": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "level": "Diploma",
+        "course": "Electronics and Communication Engineering",
+        "intake": 120
+      },
+      {
+        "level": "Diploma",
+        "course": "Mechanical Engineering",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering",
+        "intake": 240
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering (Cyber Security)",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering (Data Science)",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Electronics and Communications Engineering",
+        "intake": 180
+      },
+      {
+        "level": "UG",
+        "course": "Mechanical Engineering",
+        "intake": 150
+      },
+      {
+        "level": "PG",
+        "course": "Power Systems",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "VLSI and Embedded Systems",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "MBA",
+        "intake": 180
+      },
+      {
+        "level": "PG",
+        "course": "Computer Science & Engineering",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "Thermal Engineering",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "Structural Engineering",
+        "intake": 36
+      },
+      {
+        "level": "PG",
+        "course": "CAD CAM",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "MCA",
+        "intake": 180
+      }
+    ],
+    "fees": [
+      {
+        "sno": 1,
+        "description": "Application Processing Fee (UG/PG)",
+        "category": "ALL",
+        "feeAmount": 750,
+        "totalDemand": 750,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 2,
+        "description": "Application Processing Fee (Both UG & PG)",
+        "category": "ALL",
+        "feeAmount": 1000,
+        "totalDemand": 1000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 3,
+        "description": "Inspection Fee for Temp. Affiliation UG (4 courses)",
+        "category": "NONAUT",
+        "feeAmount": 20000,
+        "totalDemand": 23000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 4,
+        "description": "Inspection Fee for Temp. Affiliation PG",
+        "category": "NONAUT",
+        "feeAmount": 10000,
+        "totalDemand": 80000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 5,
+        "description": "Inspection Fee for Permanent Affiliation UG",
+        "category": "AUT",
+        "feeAmount": 40000,
+        "totalDemand": 280000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 6,
+        "description": "M.Tech / M.Pharmacy per course",
+        "category": "AUT",
+        "feeAmount": 50000,
+        "totalDemand": 300000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 7,
+        "description": "Affiliation Fee \u2014 Year 1 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 10500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 8,
+        "description": "Affiliation Fee \u2014 Year 2 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 9,
+        "description": "Affiliation Fee \u2014 Year 3 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 10,
+        "description": "Affiliation Fee \u2014 Year 4 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 11,
+        "description": "Common Service Fee \u2014 IV Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1620600,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 12,
+        "description": "Common Service Fee \u2014 III Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1598400,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 13,
+        "description": "Common Service Fee \u2014 II Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1350500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      }
+    ]
+  },
+  {
+    "code": "JNTUV-024",
+    "name": "Visakha Institute of Management Science",
+    "district": "Visakhapatnam",
+    "year": "2010",
+    "type": "NONAUT",
+    "category": "Engineering",
+    "programme": "PG",
+    "website": null,
+    "naac": null,
+    "branches": [
+      {
+        "level": "PG",
+        "course": "MBA",
+        "intake": 180
+      }
+    ],
+    "fees": [
+      {
+        "sno": 1,
+        "description": "Application Processing Fee (UG/PG)",
+        "category": "ALL",
+        "feeAmount": 750,
+        "totalDemand": 750,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 2,
+        "description": "Application Processing Fee (Both UG & PG)",
+        "category": "ALL",
+        "feeAmount": 1000,
+        "totalDemand": 1000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 3,
+        "description": "Inspection Fee for Temp. Affiliation UG (4 courses)",
+        "category": "NONAUT",
+        "feeAmount": 20000,
+        "totalDemand": 23000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 4,
+        "description": "Inspection Fee for Temp. Affiliation PG",
+        "category": "NONAUT",
+        "feeAmount": 10000,
+        "totalDemand": 80000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 5,
+        "description": "Inspection Fee for Permanent Affiliation UG",
+        "category": "AUT",
+        "feeAmount": 40000,
+        "totalDemand": 280000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 6,
+        "description": "M.Tech / M.Pharmacy per course",
+        "category": "AUT",
+        "feeAmount": 50000,
+        "totalDemand": 300000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 7,
+        "description": "Affiliation Fee \u2014 Year 1 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 10500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 8,
+        "description": "Affiliation Fee \u2014 Year 2 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 9,
+        "description": "Affiliation Fee \u2014 Year 3 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 10,
+        "description": "Affiliation Fee \u2014 Year 4 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 11,
+        "description": "Common Service Fee \u2014 IV Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1620600,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 12,
+        "description": "Common Service Fee \u2014 III Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1598400,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 13,
+        "description": "Common Service Fee \u2014 II Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1350500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      }
+    ]
+  },
+  {
+    "code": "JNTUV-025",
+    "name": "Satya Institute of Technology and Management",
+    "district": "Vizianagaram",
+    "year": "2011",
+    "type": "NONAUT",
+    "category": "Engineering",
+    "programme": "Both",
+    "website": null,
+    "naac": null,
+    "branches": [
+      {
+        "level": "UG",
+        "course": "Artificial Intelligence and Data Science",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Civil Engineering",
+        "intake": 30
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering",
+        "intake": 180
+      },
+      {
+        "level": "UG",
+        "course": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Electronics & Communication Engg",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "BCA",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "BBA",
+        "intake": 60
+      },
+      {
+        "level": "PG",
+        "course": "MBA",
+        "intake": 60
+      },
+      {
+        "level": "PG",
+        "course": "Computer Science",
+        "intake": 12
+      },
+      {
+        "level": "PG",
+        "course": "MCA",
+        "intake": 60
+      }
+    ],
+    "fees": [
+      {
+        "sno": 1,
+        "description": "Application Processing Fee (UG/PG)",
+        "category": "ALL",
+        "feeAmount": 750,
+        "totalDemand": 750,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 2,
+        "description": "Application Processing Fee (Both UG & PG)",
+        "category": "ALL",
+        "feeAmount": 1000,
+        "totalDemand": 1000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 3,
+        "description": "Inspection Fee for Temp. Affiliation UG (4 courses)",
+        "category": "NONAUT",
+        "feeAmount": 20000,
+        "totalDemand": 23000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 4,
+        "description": "Inspection Fee for Temp. Affiliation PG",
+        "category": "NONAUT",
+        "feeAmount": 10000,
+        "totalDemand": 80000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 5,
+        "description": "Inspection Fee for Permanent Affiliation UG",
+        "category": "AUT",
+        "feeAmount": 40000,
+        "totalDemand": 280000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 6,
+        "description": "M.Tech / M.Pharmacy per course",
+        "category": "AUT",
+        "feeAmount": 50000,
+        "totalDemand": 300000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 7,
+        "description": "Affiliation Fee \u2014 Year 1 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 10500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 8,
+        "description": "Affiliation Fee \u2014 Year 2 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 9,
+        "description": "Affiliation Fee \u2014 Year 3 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 10,
+        "description": "Affiliation Fee \u2014 Year 4 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 11,
+        "description": "Common Service Fee \u2014 IV Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1620600,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 12,
+        "description": "Common Service Fee \u2014 III Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1598400,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 13,
+        "description": "Common Service Fee \u2014 II Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1350500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      }
+    ]
+  },
+  {
+    "code": "JNTUV-026",
+    "name": "Avanthi Institute of Pharmaceutical Science",
+    "district": "Vizianagaram",
+    "year": null,
+    "type": "AUT",
+    "category": "Pharmacy",
+    "programme": "PG",
+    "website": null,
+    "naac": null,
+    "branches": [
+      {
+        "level": "UG",
+        "course": "B.Pharm",
+        "intake": 100
+      },
+      {
+        "level": "PG",
+        "course": "M.Pharm (Pharmaceutical Technology)",
+        "intake": 15
+      },
+      {
+        "level": "PG",
+        "course": "M.Pharm (Pharmacology)",
+        "intake": 15
+      },
+      {
+        "level": "PG",
+        "course": "M.Pharm (Pharmaceutical Analysis)",
+        "intake": 15
+      },
+      {
+        "level": "PG",
+        "course": "M.Pharm (Pharmaceutics)",
+        "intake": 15
+      },
+      {
+        "level": "UG",
+        "course": "Pharm.D",
+        "intake": 30
+      },
+      {
+        "level": "PG",
+        "course": "Pharm.D (Post Baccalaureate)",
+        "intake": 10
+      }
+    ],
+    "fees": [
+      {
+        "sno": 1,
+        "description": "Application Processing Fee (UG/PG)",
+        "category": "ALL",
+        "feeAmount": 750,
+        "totalDemand": 750,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 2,
+        "description": "Application Processing Fee (Both UG & PG)",
+        "category": "ALL",
+        "feeAmount": 1000,
+        "totalDemand": 1000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 3,
+        "description": "Inspection Fee for Temp. Affiliation UG (4 courses)",
+        "category": "NONAUT",
+        "feeAmount": 20000,
+        "totalDemand": 23000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 4,
+        "description": "Inspection Fee for Temp. Affiliation PG",
+        "category": "NONAUT",
+        "feeAmount": 10000,
+        "totalDemand": 80000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 5,
+        "description": "Inspection Fee for Permanent Affiliation UG",
+        "category": "AUT",
+        "feeAmount": 40000,
+        "totalDemand": 280000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 6,
+        "description": "M.Tech / M.Pharmacy per course",
+        "category": "AUT",
+        "feeAmount": 50000,
+        "totalDemand": 300000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 7,
+        "description": "Affiliation Fee \u2014 Year 1 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 10500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 8,
+        "description": "Affiliation Fee \u2014 Year 2 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 9,
+        "description": "Affiliation Fee \u2014 Year 3 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 10,
+        "description": "Affiliation Fee \u2014 Year 4 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 11,
+        "description": "Common Service Fee \u2014 IV Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1620600,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 12,
+        "description": "Common Service Fee \u2014 III Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1598400,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 13,
+        "description": "Common Service Fee \u2014 II Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1350500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      }
+    ]
+  },
+  {
+    "code": "JNTUV-027",
+    "name": "Behara College of Engineering and Technology",
+    "district": "Visakhapatnam",
+    "year": "2024",
+    "type": "NONAUT",
+    "category": "Engineering",
+    "programme": "UG",
+    "website": null,
+    "naac": null,
+    "branches": [
+      {
+        "level": "UG",
+        "course": "Computer Science & Engineering",
+        "intake": 180
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering (Data Science)",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Electrical and Electronics Engineering",
+        "intake": 30
+      },
+      {
+        "level": "UG",
+        "course": "Electronics and Communication Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Mechanical Engineering",
+        "intake": 30
+      }
+    ],
+    "fees": [
+      {
+        "sno": 1,
+        "description": "Application Processing Fee (UG/PG)",
+        "category": "ALL",
+        "feeAmount": 750,
+        "totalDemand": 750,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 2,
+        "description": "Application Processing Fee (Both UG & PG)",
+        "category": "ALL",
+        "feeAmount": 1000,
+        "totalDemand": 1000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 3,
+        "description": "Inspection Fee for Temp. Affiliation UG (4 courses)",
+        "category": "NONAUT",
+        "feeAmount": 20000,
+        "totalDemand": 23000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 4,
+        "description": "Inspection Fee for Temp. Affiliation PG",
+        "category": "NONAUT",
+        "feeAmount": 10000,
+        "totalDemand": 80000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 5,
+        "description": "Inspection Fee for Permanent Affiliation UG",
+        "category": "AUT",
+        "feeAmount": 40000,
+        "totalDemand": 280000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 6,
+        "description": "M.Tech / M.Pharmacy per course",
+        "category": "AUT",
+        "feeAmount": 50000,
+        "totalDemand": 300000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 7,
+        "description": "Affiliation Fee \u2014 Year 1 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 10500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 8,
+        "description": "Affiliation Fee \u2014 Year 2 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 9,
+        "description": "Affiliation Fee \u2014 Year 3 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 10,
+        "description": "Affiliation Fee \u2014 Year 4 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 11,
+        "description": "Common Service Fee \u2014 IV Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1620600,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 12,
+        "description": "Common Service Fee \u2014 III Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1598400,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 13,
+        "description": "Common Service Fee \u2014 II Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1350500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      }
+    ]
+  },
+  {
+    "code": "JNTUV-028",
+    "name": "Emmanuel College of Pharmacy",
+    "district": "Visakhapatnam",
+    "year": null,
+    "type": "NONAUT",
+    "category": "Pharmacy",
+    "programme": "Both",
+    "website": null,
+    "naac": null,
+    "branches": [
+      {
+        "level": "Diploma",
+        "course": "D.Pharm",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "B.Pharm",
+        "intake": 100
+      },
+      {
+        "level": "PG",
+        "course": "M.Pharm (Pharmaceutical Analysis)",
+        "intake": 6
+      },
+      {
+        "level": "PG",
+        "course": "M.Pharm (Pharmaceutics)",
+        "intake": 6
+      }
+    ],
+    "fees": [
+      {
+        "sno": 1,
+        "description": "Application Processing Fee (UG/PG)",
+        "category": "ALL",
+        "feeAmount": 750,
+        "totalDemand": 750,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 2,
+        "description": "Application Processing Fee (Both UG & PG)",
+        "category": "ALL",
+        "feeAmount": 1000,
+        "totalDemand": 1000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 3,
+        "description": "Inspection Fee for Temp. Affiliation UG (4 courses)",
+        "category": "NONAUT",
+        "feeAmount": 20000,
+        "totalDemand": 23000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 4,
+        "description": "Inspection Fee for Temp. Affiliation PG",
+        "category": "NONAUT",
+        "feeAmount": 10000,
+        "totalDemand": 80000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 5,
+        "description": "Inspection Fee for Permanent Affiliation UG",
+        "category": "AUT",
+        "feeAmount": 40000,
+        "totalDemand": 280000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 6,
+        "description": "M.Tech / M.Pharmacy per course",
+        "category": "AUT",
+        "feeAmount": 50000,
+        "totalDemand": 300000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 7,
+        "description": "Affiliation Fee \u2014 Year 1 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 10500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 8,
+        "description": "Affiliation Fee \u2014 Year 2 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 9,
+        "description": "Affiliation Fee \u2014 Year 3 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 10,
+        "description": "Affiliation Fee \u2014 Year 4 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 11,
+        "description": "Common Service Fee \u2014 IV Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1620600,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 12,
+        "description": "Common Service Fee \u2014 III Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1598400,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 13,
+        "description": "Common Service Fee \u2014 II Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1350500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      }
+    ]
+  },
+  {
+    "code": "JNTUV-029",
+    "name": "Gokul Group of Institutions",
+    "district": "Vizianagaram",
+    "year": "2010",
+    "type": "NONAUT",
+    "category": "Engineering",
+    "programme": "Both",
+    "website": null,
+    "naac": null,
+    "branches": [
+      {
+        "level": "Diploma",
+        "course": "Civil Engineering",
+        "intake": 30
+      },
+      {
+        "level": "Diploma",
+        "course": "Electrical and Electronics Engineering",
+        "intake": 30
+      },
+      {
+        "level": "Diploma",
+        "course": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Civil Engineering",
+        "intake": 30
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering (Artificial Intelligence)",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering (Data Science)",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "level": "PG",
+        "course": "MBA",
+        "intake": 60
+      },
+      {
+        "level": "PG",
+        "course": "Power Systems",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "Thermal Engineering",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "Geotechnical Engineering",
+        "intake": 18
+      }
+    ],
+    "fees": [
+      {
+        "sno": 1,
+        "description": "Application Processing Fee (UG/PG)",
+        "category": "ALL",
+        "feeAmount": 750,
+        "totalDemand": 750,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 2,
+        "description": "Application Processing Fee (Both UG & PG)",
+        "category": "ALL",
+        "feeAmount": 1000,
+        "totalDemand": 1000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 3,
+        "description": "Inspection Fee for Temp. Affiliation UG (4 courses)",
+        "category": "NONAUT",
+        "feeAmount": 20000,
+        "totalDemand": 23000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 4,
+        "description": "Inspection Fee for Temp. Affiliation PG",
+        "category": "NONAUT",
+        "feeAmount": 10000,
+        "totalDemand": 80000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 5,
+        "description": "Inspection Fee for Permanent Affiliation UG",
+        "category": "AUT",
+        "feeAmount": 40000,
+        "totalDemand": 280000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 6,
+        "description": "M.Tech / M.Pharmacy per course",
+        "category": "AUT",
+        "feeAmount": 50000,
+        "totalDemand": 300000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 7,
+        "description": "Affiliation Fee \u2014 Year 1 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 10500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 8,
+        "description": "Affiliation Fee \u2014 Year 2 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 9,
+        "description": "Affiliation Fee \u2014 Year 3 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 10,
+        "description": "Affiliation Fee \u2014 Year 4 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 11,
+        "description": "Common Service Fee \u2014 IV Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1620600,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 12,
+        "description": "Common Service Fee \u2014 III Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1598400,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 13,
+        "description": "Common Service Fee \u2014 II Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1350500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      }
+    ]
+  },
+  {
+    "code": "JNTUV-030",
+    "name": "Gokul College of Pharmacy",
+    "district": "Vizianagaram",
+    "year": null,
+    "type": "NONAUT",
+    "category": "Pharmacy",
+    "programme": "Both",
+    "website": null,
+    "naac": null,
+    "branches": [
+      {
+        "level": "UG",
+        "course": "B.Pharm",
+        "intake": 100
+      },
+      {
+        "level": "PG",
+        "course": "M.Pharm (Pharmaceutical Analysis)",
+        "intake": 15
+      },
+      {
+        "level": "PG",
+        "course": "M.Pharm (Regulatory Affairs)",
+        "intake": 15
+      },
+      {
+        "level": "PG",
+        "course": "M.Pharm (Pharmaceutics)",
+        "intake": 15
+      },
+      {
+        "level": "UG",
+        "course": "Pharm.D",
+        "intake": 30
+      }
+    ],
+    "fees": [
+      {
+        "sno": 1,
+        "description": "Application Processing Fee (UG/PG)",
+        "category": "ALL",
+        "feeAmount": 750,
+        "totalDemand": 750,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 2,
+        "description": "Application Processing Fee (Both UG & PG)",
+        "category": "ALL",
+        "feeAmount": 1000,
+        "totalDemand": 1000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 3,
+        "description": "Inspection Fee for Temp. Affiliation UG (4 courses)",
+        "category": "NONAUT",
+        "feeAmount": 20000,
+        "totalDemand": 23000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 4,
+        "description": "Inspection Fee for Temp. Affiliation PG",
+        "category": "NONAUT",
+        "feeAmount": 10000,
+        "totalDemand": 80000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 5,
+        "description": "Inspection Fee for Permanent Affiliation UG",
+        "category": "AUT",
+        "feeAmount": 40000,
+        "totalDemand": 280000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 6,
+        "description": "M.Tech / M.Pharmacy per course",
+        "category": "AUT",
+        "feeAmount": 50000,
+        "totalDemand": 300000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 7,
+        "description": "Affiliation Fee \u2014 Year 1 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 10500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 8,
+        "description": "Affiliation Fee \u2014 Year 2 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 9,
+        "description": "Affiliation Fee \u2014 Year 3 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 10,
+        "description": "Affiliation Fee \u2014 Year 4 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 11,
+        "description": "Common Service Fee \u2014 IV Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1620600,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 12,
+        "description": "Common Service Fee \u2014 III Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1598400,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 13,
+        "description": "Common Service Fee \u2014 II Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1350500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      }
+    ]
+  },
+  {
+    "code": "JNTUV-031",
+    "name": "Sri Sivani College of Pharmacy",
+    "district": "Srikakulam",
+    "year": null,
+    "type": "NONAUT",
+    "category": "Pharmacy",
+    "programme": "Both",
+    "website": null,
+    "naac": null,
+    "branches": [
+      {
+        "level": "UG",
+        "course": "B.Pharm",
+        "intake": 100
+      },
+      {
+        "level": "PG",
+        "course": "M.Pharm (Regulatory Affairs)",
+        "intake": 6
+      },
+      {
+        "level": "PG",
+        "course": "M.Pharm (Pharmaceutical Analysis)",
+        "intake": 15
+      },
+      {
+        "level": "PG",
+        "course": "M.Pharm (Pharmaceutics)",
+        "intake": 9
+      }
+    ],
+    "fees": [
+      {
+        "sno": 1,
+        "description": "Application Processing Fee (UG/PG)",
+        "category": "ALL",
+        "feeAmount": 750,
+        "totalDemand": 750,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 2,
+        "description": "Application Processing Fee (Both UG & PG)",
+        "category": "ALL",
+        "feeAmount": 1000,
+        "totalDemand": 1000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 3,
+        "description": "Inspection Fee for Temp. Affiliation UG (4 courses)",
+        "category": "NONAUT",
+        "feeAmount": 20000,
+        "totalDemand": 23000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 4,
+        "description": "Inspection Fee for Temp. Affiliation PG",
+        "category": "NONAUT",
+        "feeAmount": 10000,
+        "totalDemand": 80000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 5,
+        "description": "Inspection Fee for Permanent Affiliation UG",
+        "category": "AUT",
+        "feeAmount": 40000,
+        "totalDemand": 280000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 6,
+        "description": "M.Tech / M.Pharmacy per course",
+        "category": "AUT",
+        "feeAmount": 50000,
+        "totalDemand": 300000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 7,
+        "description": "Affiliation Fee \u2014 Year 1 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 10500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 8,
+        "description": "Affiliation Fee \u2014 Year 2 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 9,
+        "description": "Affiliation Fee \u2014 Year 3 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 10,
+        "description": "Affiliation Fee \u2014 Year 4 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 11,
+        "description": "Common Service Fee \u2014 IV Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1620600,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 12,
+        "description": "Common Service Fee \u2014 III Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1598400,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 13,
+        "description": "Common Service Fee \u2014 II Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1350500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      }
+    ]
+  },
+  {
+    "code": "JNTUV-032",
+    "name": "Sri Venkateswara College of Engineering & Technology",
+    "district": "Srikakulam",
+    "year": "2008",
+    "type": "NONAUT",
+    "category": "Engineering",
+    "programme": "Both",
+    "website": null,
+    "naac": null,
+    "branches": [
+      {
+        "level": "UG",
+        "course": "Artificial Intelligence and Machine Learning",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Civil Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering",
+        "intake": 240
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Electrical and Electronics Engineering",
+        "intake": 30
+      },
+      {
+        "level": "UG",
+        "course": "Electronics and Communications Engineering",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "level": "PG",
+        "course": "Thermal Engineering",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "Control Systems",
+        "intake": 9
+      },
+      {
+        "level": "PG",
+        "course": "MBA",
+        "intake": 120
+      },
+      {
+        "level": "PG",
+        "course": "Power Electronics",
+        "intake": 9
+      },
+      {
+        "level": "PG",
+        "course": "VLSI",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "Computer Science & Engineering",
+        "intake": 18
+      }
+    ],
+    "fees": [
+      {
+        "sno": 1,
+        "description": "Application Processing Fee (UG/PG)",
+        "category": "ALL",
+        "feeAmount": 750,
+        "totalDemand": 750,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 2,
+        "description": "Application Processing Fee (Both UG & PG)",
+        "category": "ALL",
+        "feeAmount": 1000,
+        "totalDemand": 1000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 3,
+        "description": "Inspection Fee for Temp. Affiliation UG (4 courses)",
+        "category": "NONAUT",
+        "feeAmount": 20000,
+        "totalDemand": 23000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 4,
+        "description": "Inspection Fee for Temp. Affiliation PG",
+        "category": "NONAUT",
+        "feeAmount": 10000,
+        "totalDemand": 80000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 5,
+        "description": "Inspection Fee for Permanent Affiliation UG",
+        "category": "AUT",
+        "feeAmount": 40000,
+        "totalDemand": 280000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 6,
+        "description": "M.Tech / M.Pharmacy per course",
+        "category": "AUT",
+        "feeAmount": 50000,
+        "totalDemand": 300000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 7,
+        "description": "Affiliation Fee \u2014 Year 1 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 10500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 8,
+        "description": "Affiliation Fee \u2014 Year 2 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 9,
+        "description": "Affiliation Fee \u2014 Year 3 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 10,
+        "description": "Affiliation Fee \u2014 Year 4 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 11,
+        "description": "Common Service Fee \u2014 IV Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1620600,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 12,
+        "description": "Common Service Fee \u2014 III Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1598400,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 13,
+        "description": "Common Service Fee \u2014 II Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1350500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      }
+    ]
+  },
+  {
+    "code": "JNTUV-033",
+    "name": "Viswanadha Institute of Pharmaceutical Science",
+    "district": "Visakhapatnam",
+    "year": null,
+    "type": "NONAUT",
+    "category": "Pharmacy",
+    "programme": "Both",
+    "website": null,
+    "naac": null,
+    "branches": [
+      {
+        "level": "UG",
+        "course": "B.Pharm",
+        "intake": 100
+      },
+      {
+        "level": "PG",
+        "course": "M.Pharm (Pharmaceutical Analysis)",
+        "intake": 12
+      },
+      {
+        "level": "PG",
+        "course": "M.Pharm (Pharmaceutics)",
+        "intake": 15
+      },
+      {
+        "level": "UG",
+        "course": "Pharm.D",
+        "intake": 30
+      }
+    ],
+    "fees": [
+      {
+        "sno": 1,
+        "description": "Application Processing Fee (UG/PG)",
+        "category": "ALL",
+        "feeAmount": 750,
+        "totalDemand": 750,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 2,
+        "description": "Application Processing Fee (Both UG & PG)",
+        "category": "ALL",
+        "feeAmount": 1000,
+        "totalDemand": 1000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 3,
+        "description": "Inspection Fee for Temp. Affiliation UG (4 courses)",
+        "category": "NONAUT",
+        "feeAmount": 20000,
+        "totalDemand": 23000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 4,
+        "description": "Inspection Fee for Temp. Affiliation PG",
+        "category": "NONAUT",
+        "feeAmount": 10000,
+        "totalDemand": 80000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 5,
+        "description": "Inspection Fee for Permanent Affiliation UG",
+        "category": "AUT",
+        "feeAmount": 40000,
+        "totalDemand": 280000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 6,
+        "description": "M.Tech / M.Pharmacy per course",
+        "category": "AUT",
+        "feeAmount": 50000,
+        "totalDemand": 300000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 7,
+        "description": "Affiliation Fee \u2014 Year 1 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 10500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 8,
+        "description": "Affiliation Fee \u2014 Year 2 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 9,
+        "description": "Affiliation Fee \u2014 Year 3 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 10,
+        "description": "Affiliation Fee \u2014 Year 4 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 11,
+        "description": "Common Service Fee \u2014 IV Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1620600,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 12,
+        "description": "Common Service Fee \u2014 III Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1598400,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 13,
+        "description": "Common Service Fee \u2014 II Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1350500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      }
+    ]
+  },
+  {
+    "code": "JNTUV-034",
+    "name": "Avanthi Institute of Engineering and Technology, Bhogapuram",
+    "district": "Vizianagaram",
+    "year": "2005",
+    "type": "AUT",
+    "category": "Engineering",
+    "programme": "Both",
+    "website": null,
+    "naac": null,
+    "branches": [
+      {
+        "level": "Diploma",
+        "course": "Computer Science and Engineering",
+        "intake": 120
+      },
+      {
+        "level": "Diploma",
+        "course": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "level": "Diploma",
+        "course": "Electronics and Communication Engineering",
+        "intake": 60
+      },
+      {
+        "level": "Diploma",
+        "course": "Mechanical Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering",
+        "intake": 420
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering (Data Science)",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+        "intake": 240
+      },
+      {
+        "level": "UG",
+        "course": "Electrical and Electronics Engineering",
+        "intake": 60
+      },
+      {
+        "level": "UG",
+        "course": "Electronics and Communications Engineering",
+        "intake": 240
+      },
+      {
+        "level": "UG",
+        "course": "Mechanical Engineering",
+        "intake": 120
+      },
+      {
+        "level": "PG",
+        "course": "VLSI Design",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "Computer Science & Engineering",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "MBA",
+        "intake": 180
+      },
+      {
+        "level": "PG",
+        "course": "CAD/CAM Engineering",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "Power Systems",
+        "intake": 18
+      },
+      {
+        "level": "PG",
+        "course": "MCA",
+        "intake": 180
+      },
+      {
+        "level": "PG",
+        "course": "Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+        "intake": 18
+      }
+    ],
+    "fees": [
+      {
+        "sno": 1,
+        "description": "Application Processing Fee (UG/PG)",
+        "category": "ALL",
+        "feeAmount": 750,
+        "totalDemand": 750,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 2,
+        "description": "Application Processing Fee (Both UG & PG)",
+        "category": "ALL",
+        "feeAmount": 1000,
+        "totalDemand": 1000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 3,
+        "description": "Inspection Fee for Temp. Affiliation UG (4 courses)",
+        "category": "NONAUT",
+        "feeAmount": 20000,
+        "totalDemand": 23000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 4,
+        "description": "Inspection Fee for Temp. Affiliation PG",
+        "category": "NONAUT",
+        "feeAmount": 10000,
+        "totalDemand": 80000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 5,
+        "description": "Inspection Fee for Permanent Affiliation UG",
+        "category": "AUT",
+        "feeAmount": 40000,
+        "totalDemand": 280000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 6,
+        "description": "M.Tech / M.Pharmacy per course",
+        "category": "AUT",
+        "feeAmount": 50000,
+        "totalDemand": 300000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 7,
+        "description": "Affiliation Fee \u2014 Year 1 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 10500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 8,
+        "description": "Affiliation Fee \u2014 Year 2 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 9,
+        "description": "Affiliation Fee \u2014 Year 3 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 21000,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 10,
+        "description": "Affiliation Fee \u2014 Year 4 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 11,
+        "description": "Common Service Fee \u2014 IV Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1620600,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 12,
+        "description": "Common Service Fee \u2014 III Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1598400,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 13,
+        "description": "Common Service Fee \u2014 II Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 1350500,
+        "totalCollection": null,
+        "totalDue": null,
+        "dateOfCredit": null
+      }
+    ]
+  },
+  {
+    "code": "JNTUV-035",
+    "name": "Vignan Institute of Pharmaceutical Technology",
+    "district": "Visakhapatnam",
+    "year": "2006",
+    "type": "AUT",
+    "category": "Pharmacy",
+    "programme": "Both",
+    "website": "",
+    "naac": "A",
+    "branches": [
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Electronics & Communication Engineering",
+        "intake": 60
+      }
+    ],
+    "fees": [
+      {
+        "sno": 1,
+        "description": "Application Processing Fee (UG/PG)",
+        "category": "ALL",
+        "feeAmount": 750,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 2,
+        "description": "Application Processing Fee (Both UG & PG)",
+        "category": "ALL",
+        "feeAmount": 1000,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 3,
+        "description": "Inspection Fee for Temp. Affiliation UG (4 courses)",
+        "category": "NONAUT",
+        "feeAmount": 20000,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 4,
+        "description": "Inspection Fee for Temp. Affiliation PG",
+        "category": "NONAUT",
+        "feeAmount": 10000,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 5,
+        "description": "Inspection Fee for Permanent Affiliation UG",
+        "category": "AUT",
+        "feeAmount": 40000,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 6,
+        "description": "M.Tech / M.Pharmacy per course",
+        "category": "AUT",
+        "feeAmount": 50000,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 7,
+        "description": "Affiliation Fee \u2014 Year 1 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 8,
+        "description": "Affiliation Fee \u2014 Year 2 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 9,
+        "description": "Affiliation Fee \u2014 Year 3 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 10,
+        "description": "Affiliation Fee \u2014 Year 4 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 11,
+        "description": "Common Service Fee \u2014 IV Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 12,
+        "description": "Common Service Fee \u2014 III Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 13,
+        "description": "Common Service Fee \u2014 II Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      }
+    ]
+  },
+  {
+    "code": "JNTUV-036",
+    "name": "Baba Institute of Technology and Sciences",
+    "district": "Visakhapatnam",
+    "year": "2006",
+    "type": "AUT",
+    "category": "Engineering",
+    "programme": "Both",
+    "website": "",
+    "naac": "A",
+    "branches": [
+      {
+        "level": "UG",
+        "course": "Computer Science and Engineering",
+        "intake": 120
+      },
+      {
+        "level": "UG",
+        "course": "Electronics & Communication Engineering",
+        "intake": 60
+      }
+    ],
+    "fees": [
+      {
+        "sno": 1,
+        "description": "Application Processing Fee (UG/PG)",
+        "category": "ALL",
+        "feeAmount": 750,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 2,
+        "description": "Application Processing Fee (Both UG & PG)",
+        "category": "ALL",
+        "feeAmount": 1000,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 3,
+        "description": "Inspection Fee for Temp. Affiliation UG (4 courses)",
+        "category": "NONAUT",
+        "feeAmount": 20000,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 4,
+        "description": "Inspection Fee for Temp. Affiliation PG",
+        "category": "NONAUT",
+        "feeAmount": 10000,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 5,
+        "description": "Inspection Fee for Permanent Affiliation UG",
+        "category": "AUT",
+        "feeAmount": 40000,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 6,
+        "description": "M.Tech / M.Pharmacy per course",
+        "category": "AUT",
+        "feeAmount": 50000,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 7,
+        "description": "Affiliation Fee \u2014 Year 1 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 8,
+        "description": "Affiliation Fee \u2014 Year 2 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 9,
+        "description": "Affiliation Fee \u2014 Year 3 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 10,
+        "description": "Affiliation Fee \u2014 Year 4 (Non-Autonomous)",
+        "category": "NONAUT",
+        "feeAmount": 175,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 11,
+        "description": "Common Service Fee \u2014 IV Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 12,
+        "description": "Common Service Fee \u2014 III Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      },
+      {
+        "sno": 13,
+        "description": "Common Service Fee \u2014 II Year UG",
+        "category": "AUT",
+        "feeAmount": 1850,
+        "totalDemand": 0,
+        "totalCollection": 0,
+        "totalDue": 0,
+        "dateOfCredit": null
+      }
+    ]
+  }
+]
